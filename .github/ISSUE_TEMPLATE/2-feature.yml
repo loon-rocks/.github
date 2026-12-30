@@ -1,0 +1,47 @@
+name: Feature
+description: A new or changed capability in dive or Dive Desktop.
+title: "<area>: <what changes>"
+type: Feature
+projects: ["loon-rocks/1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pick the repository first: [dive-desktop](https://github.com/loon-rocks/dive-desktop/issues/new/choose) for anything only in the Dive Desktop app (its UI, packaging, signing, releases); [dive](https://github.com/loon-rocks/dive/issues/new/choose) for the CLI, workbench, runtime, stores and library. Work that needs both: file it in dive and say so.
+        Start from the problem, not the solution. One request per issue. Search open issues first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: When I ..., I want ..., so I can ...
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who it is for
+      description: Who has this problem, for example dive users writing plans, Desktop users, or dive developers.
+    validations:
+      required: true
+  - type: textarea
+    id: why-now
+    attributes:
+      label: Why now
+      description: What this unblocks or what goes wrong without it.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Optional. How you picture it working.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional. Other ways to solve it, including doing nothing.
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: Optional. What this request does not cover.
