@@ -1,5 +1,5 @@
 name: Bug
-description: Something in dive or Dive Desktop is wrong or broken.
+description: Something in dive, Dive Desktop or a pack is wrong or broken.
 title: "<area>: <what is wrong>"
 type: Bug
 projects: ["loon-rocks/1"]
@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Pick the repository first: [dive-desktop](https://github.com/loon-rocks/dive-desktop/issues/new/choose) for anything only in the Dive Desktop app (its UI, packaging, signing, releases); [dive](https://github.com/loon-rocks/dive/issues/new/choose) for the CLI, workbench, runtime, stores and library. Work that needs both: file it in dive and say so.
+        Pick the repository first: [dive-desktop](https://github.com/loon-rocks/dive-desktop/issues/new/choose) for anything only in the Dive Desktop app (its UI, packaging, signing, releases); [packs](https://github.com/loon-rocks/packs/issues/new/choose) for an official pack (github, slack, web); [pack-template](https://github.com/loon-rocks/pack-template/issues/new/choose) for the pack template itself; [dive](https://github.com/loon-rocks/dive/issues/new/choose) for everything else: the CLI, workbench, runtime, stores, library and the `dive pack` commands. Work that needs more than one: file it in dive and say so.
         One problem per issue. Search open issues first. Title: `<area>: <what is wrong>`, in plain words, under 70 characters.
   - type: textarea
     id: what-happened
@@ -52,13 +52,15 @@ body:
         - Workbench
         - Dive Desktop
         - Library or API
+        - A pack
+        - Pack template
     validations:
       required: true
   - type: input
     id: environment
     attributes:
       label: Version and environment
-      description: dive or Dive Desktop version, OS, and store backend.
+      description: dive or Dive Desktop version, pack name and version if any, OS, and store backend.
       placeholder: "dive 0.1.68, macOS 15.2, Postgres store"
     validations:
       required: true

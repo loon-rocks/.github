@@ -1,5 +1,5 @@
 name: Feature
-description: A new or changed capability in dive or Dive Desktop.
+description: A new or changed capability in dive, Dive Desktop or a pack.
 title: "<area>: <what changes>"
 type: Feature
 projects: ["loon-rocks/1"]
@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Pick the repository first: [dive-desktop](https://github.com/loon-rocks/dive-desktop/issues/new/choose) for anything only in the Dive Desktop app (its UI, packaging, signing, releases); [dive](https://github.com/loon-rocks/dive/issues/new/choose) for the CLI, workbench, runtime, stores and library. Work that needs both: file it in dive and say so.
+        Pick the repository first: [dive-desktop](https://github.com/loon-rocks/dive-desktop/issues/new/choose) for anything only in the Dive Desktop app (its UI, packaging, signing, releases); [packs](https://github.com/loon-rocks/packs/issues/new/choose) for an official pack (github, slack, web); [pack-template](https://github.com/loon-rocks/pack-template/issues/new/choose) for the pack template itself; [dive](https://github.com/loon-rocks/dive/issues/new/choose) for everything else: the CLI, workbench, runtime, stores, library and the `dive pack` commands. Work that needs more than one: file it in dive and say so.
         Start from the problem, not the solution. One request per issue. Search open issues first.
   - type: textarea
     id: problem
