@@ -7,6 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
+        Pick the repository first: [dive-desktop](https://github.com/loon-rocks/dive-desktop/issues/new/choose) for anything only in the Dive Desktop app (its UI, packaging, signing, releases); [dive](https://github.com/loon-rocks/dive/issues/new/choose) for the CLI, workbench, runtime, stores and library. Work that needs both: file it in dive and say so.
         One problem per issue. Search open issues first. Title: `<area>: <what is wrong>`, in plain words, under 70 characters.
   - type: textarea
     id: what-happened
