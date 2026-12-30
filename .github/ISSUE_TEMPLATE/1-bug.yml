@@ -1,0 +1,73 @@
+name: Bug
+description: Something in dive or Dive Desktop is wrong or broken.
+title: "<area>: <what is wrong>"
+type: Bug
+projects: ["loon-rocks/1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One problem per issue. Search open issues first. Title: `<area>: <what is wrong>`, in plain words, under 70 characters.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: One or two sentences on the problem and who it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest case that shows the problem. Commands, config or a plan file are best.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What should have happened.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      description: What happened instead, including any error text.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      description: Where you saw it.
+      multiple: true
+      options:
+        - dive CLI
+        - Workbench
+        - Dive Desktop
+        - Library or API
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: dive or Dive Desktop version, OS, and store backend.
+      placeholder: "dive 0.1.68, macOS 15.2, Postgres store"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      render: text
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: How often it happens, whether there is a workaround, and whether data is lost.

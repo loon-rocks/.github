@@ -1,0 +1,35 @@
+name: Task
+description: Internal work with no direct user-facing change, such as chores, CI, refactors, migrations, docs or investigations.
+title: "<area>: <what to do>"
+type: Task
+projects: ["loon-rocks/1"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What this task changes.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What it unblocks or prevents.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done means
+      description: A checklist that shows the task is finished and how to check it.
+      placeholder: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Optional. Related issues, PRs, docs.
